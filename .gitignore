@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Personal data: never publish
+conversations/
+data/
+
+# Models: the hand model downloads itself, the sign model is trained locally
+models/
